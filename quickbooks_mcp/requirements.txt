@@ -1,0 +1,11 @@
+# MCP Framework
+fastmcp==2.3.4
+
+# HTTP client for QuickBooks API calls
+requests==2.32.3
+
+# Environment variable management
+python-dotenv==1.0.1
+
+# OAuth2 utilities (optional, for advanced flows)
+requests-oauthlib==2.0.0
